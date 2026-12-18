@@ -1,0 +1,161 @@
+[
+ {
+  "id": "dummy-13",
+  "titulo": "Boneco articulado Dummy 13",
+  "imagem": null,
+  "preco_min": 19,
+  "preco_max": 48,
+  "vendidos": "+1.000",
+  "avaliacao": 4.6,
+  "atualizado_em": "2026-12-18",
+  "anuncios_ref": [
+   "MLB66284350",
+   "MLB8064372372",
+   "MLB70627586",
+   "MLBU2634720211"
+  ]
+ },
+ {
+  "id": "suporte-controle-headset",
+  "titulo": "Suporte de mesa para controle e headset",
+  "imagem": null,
+  "preco_min": 19,
+  "preco_max": 19,
+  "vendidos": "+10 mil",
+  "avaliacao": 4.4,
+  "atualizado_em": "2026-12-18",
+  "anuncios_ref": [
+   "MLBU1421716355"
+  ]
+ },
+ {
+  "id": "suporte-tablet-parede",
+  "titulo": "Suporte de parede para tablet",
+  "imagem": null,
+  "preco_min": 19,
+  "preco_max": 19,
+  "vendidos": "+5 mil",
+  "avaliacao": 4.6,
+  "atualizado_em": "2026-12-18",
+  "anuncios_ref": []
+ },
+ {
+  "id": "vasos-espiral",
+  "titulo": "Kit 3 vasos espiral",
+  "imagem": null,
+  "preco_min": 28,
+  "preco_max": 31,
+  "vendidos": "+5 mil",
+  "avaliacao": 4.7,
+  "atualizado_em": "2026-12-18",
+  "anuncios_ref": [
+   "MLB5839076410",
+   "MLB6946358586",
+   "MLBU4075489313"
+  ]
+ },
+ {
+  "id": "cobra-articulada",
+  "titulo": "Cobra articulada (fidget)",
+  "imagem": null,
+  "preco_min": 39,
+  "preco_max": 42,
+  "vendidos": "+1.000",
+  "avaliacao": 4.5,
+  "atualizado_em": "2026-12-18",
+  "anuncios_ref": [
+   "MLB2111227466"
+  ]
+ },
+ {
+  "id": "suporte-controle-remoto",
+  "titulo": "Suporte de parede para controle remoto",
+  "imagem": null,
+  "preco_min": 15,
+  "preco_max": 25,
+  "vendidos": "+1.000",
+  "avaliacao": 4.9,
+  "atualizado_em": "2026-12-18",
+  "anuncios_ref": [
+   "MLBU5145140340",
+   "MLB5065520506"
+  ]
+ },
+ {
+  "id": "estrela-sensorial",
+  "titulo": "Estrela sensorial (fidget)",
+  "imagem": null,
+  "preco_min": 29,
+  "preco_max": 29,
+  "vendidos": "+1.000",
+  "avaliacao": 4.9,
+  "atualizado_em": "2026-12-18",
+  "anuncios_ref": [
+   "MLB4620613589"
+  ]
+ },
+ {
+  "id": "dragao-articulado",
+  "titulo": "Dragão articulado",
+  "imagem": null,
+  "preco_min": 21,
+  "preco_max": 49,
+  "vendidos": "+500",
+  "avaliacao": 4.7,
+  "atualizado_em": "2026-12-18",
+  "anuncios_ref": [
+   "MLB2126977207",
+   "MLBU3816588618",
+   "MLB6297457690"
+  ]
+ },
+ {
+  "id": "ovo-dragao",
+  "titulo": "Ovo de dragão com dragão articulado",
+  "imagem": null,
+  "preco_min": 61,
+  "preco_max": 61,
+  "vendidos": "+500",
+  "avaliacao": 4.7,
+  "atualizado_em": "2026-12-18",
+  "anuncios_ref": []
+ },
+ {
+  "id": "bandeja-organizadora",
+  "titulo": "Bandeja organizadora de mesa",
+  "imagem": null,
+  "preco_min": 36,
+  "preco_max": 36,
+  "vendidos": "+500",
+  "atualizado_em": "2026-12-18",
+  "anuncios_ref": [
+   "MLB4629391503"
+  ]
+ },
+ {
+  "id": "luminaria-cogumelo",
+  "titulo": "Luminária cogumelo",
+  "imagem": null,
+  "preco_min": 69,
+  "preco_max": 69,
+  "vendidos": "+500",
+  "avaliacao": 4.2,
+  "atualizado_em": "2026-12-18",
+  "anuncios_ref": [
+   "MLBU4012453722"
+  ]
+ },
+ {
+  "id": "chaveiros-articulados",
+  "titulo": "Kit 20 chaveiros articulados de bichos",
+  "imagem": null,
+  "preco_min": 110,
+  "preco_max": 110,
+  "vendidos": "+100",
+  "avaliacao": 5.0,
+  "atualizado_em": "2026-12-18",
+  "anuncios_ref": [
+   "MLB5140695943"
+  ]
+ }
+]
