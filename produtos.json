@@ -1,27 +1,39 @@
 [
  {
+  "id": "MLB64024601",
+  "titulo": "Creality K2 com CFS (multicor)",
+  "categoria": "Impressoras",
+  "subcategoria": "Creality",
+  "preco": 3999,
+  "preco_antigo": 11500,
+  "preco_atualizado_em": "2026-12-18",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_914865-MLA111879356618_062026-O.webp",
+  "link": "https://meli.la/25Nw2H1",
+  "destaque": "+100 vendidos · 4.8★ · Full"
+ },
+ {
   "id": "MLB34239135",
   "titulo": "Creality K1C",
   "categoria": "Impressoras",
   "subcategoria": "Creality",
   "preco": 3297.03,
   "preco_antigo": 8000,
-  "preco_atualizado_em": "2026-12-17",
+  "preco_atualizado_em": "2026-12-18",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_693236-MLA99491743868_112025-O.webp",
   "link": "https://meli.la/1aeqavJ",
   "destaque": "+1000 vendidos · 4.8★ · Full"
  },
  {
-  "id": "MLB64024601",
-  "titulo": "Creality K2 com CFS (multicor)",
+  "id": "MLB65260733",
+  "titulo": "Bambu Lab A1 Mini",
   "categoria": "Impressoras",
-  "subcategoria": "Creality",
-  "preco": 4208.83,
-  "preco_antigo": 5999,
-  "preco_atualizado_em": "2026-12-17",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_914865-MLA111879356618_062026-O.webp",
-  "link": "https://meli.la/25Nw2H1",
-  "destaque": "+100 vendidos · 4.8★ · Full"
+  "subcategoria": "Bambu Lab",
+  "preco": 2070,
+  "preco_antigo": 4500,
+  "preco_atualizado_em": "2026-12-18",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_880431-MLA113216366850_072026-O.webp",
+  "link": "https://meli.la/29dBwNG",
+  "destaque": "+10 mil vendidos · 4.9★ · Full"
  },
  {
   "id": "MLB64966578",
@@ -30,22 +42,10 @@
   "subcategoria": "Bambu Lab",
   "preco": 3028.57,
   "preco_antigo": 3899,
-  "preco_atualizado_em": "2026-12-17",
+  "preco_atualizado_em": "2026-12-18",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_772446-MLA116431904603_082026-O.webp",
   "link": "https://meli.la/2FHeuMy",
   "destaque": "+1000 vendidos · 4.9★ · Full"
- },
- {
-  "id": "MLB33998539",
-  "titulo": "Creality Ender-3 V3 SE",
-  "categoria": "Impressoras",
-  "subcategoria": "Creality",
-  "preco": 1599,
-  "preco_antigo": 2039,
-  "preco_atualizado_em": "2026-12-17",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_625693-MLA99485821354_112025-O.webp",
-  "link": "https://meli.la/1R7wtHH",
-  "destaque": "+1000 vendidos · 4.8★ · Full"
  },
  {
   "id": "MLB48311654",
@@ -54,7 +54,7 @@
   "subcategoria": "Creality",
   "preco": 3099,
   "preco_antigo": 3899,
-  "preco_atualizado_em": "2026-12-17",
+  "preco_atualizado_em": "2026-12-18",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_914360-MLA123123484345_122026-O.webp",
   "link": "https://meli.la/1vYHbAG",
   "destaque": "+1000 vendidos · 4.8★ · Full"
@@ -66,7 +66,7 @@
   "subcategoria": "Bambu Lab",
   "preco": 2631.14,
   "preco_antigo": 3239,
-  "preco_atualizado_em": "2026-12-17",
+  "preco_atualizado_em": "2026-12-18",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_853666-MLA95660372594_102025-O.webp",
   "link": "https://meli.la/2mQK8n3",
   "destaque": "+10 mil vendidos · 4.9★ · Full"
@@ -78,21 +78,9 @@
   "subcategoria": "Bambu Lab",
   "preco": 4308.9,
   "preco_antigo": 4899,
-  "preco_atualizado_em": "2026-12-17",
+  "preco_atualizado_em": "2026-12-18",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_670219-MLA114429062082_082026-O.webp",
   "link": "https://meli.la/234fZi1",
-  "destaque": "+10 mil vendidos · 4.9★ · Full"
- },
- {
-  "id": "MLB65260733",
-  "titulo": "Bambu Lab A1 Mini",
-  "categoria": "Impressoras",
-  "subcategoria": "Bambu Lab",
-  "preco": 1885.08,
-  "preco_antigo": 2049,
-  "preco_atualizado_em": "2026-12-17",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_880431-MLA113216366850_072026-O.webp",
-  "link": "https://meli.la/29dBwNG",
   "destaque": "+10 mil vendidos · 4.9★ · Full"
  },
  {
@@ -102,7 +90,7 @@
   "subcategoria": "Anycubic",
   "preco": 3220.5,
   "preco_antigo": 3390,
-  "preco_atualizado_em": "2026-12-17",
+  "preco_atualizado_em": "2026-12-18",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_602331-MLA119071761800_112026-O.webp",
   "link": "https://meli.la/1nAi61h",
   "destaque": "+1000 vendidos · 4.8★ · Full"
@@ -113,10 +101,21 @@
   "categoria": "Impressoras",
   "subcategoria": "Bambu Lab",
   "preco": 5939.1,
-  "preco_atualizado_em": "2026-12-17",
+  "preco_atualizado_em": "2026-12-18",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_761263-MLA99933125465_112025-O.webp",
   "link": "https://meli.la/1QuXH88",
   "destaque": "+1000 vendidos · 4.9★ · Full"
+ },
+ {
+  "id": "MLB33998539",
+  "titulo": "Creality Ender-3 V3 SE",
+  "categoria": "Impressoras",
+  "subcategoria": "Creality",
+  "preco": 1599,
+  "preco_atualizado_em": "2026-12-18",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_625693-MLA99485821354_112025-O.webp",
+  "link": "https://meli.la/1R7wtHH",
+  "destaque": "+1000 vendidos · 4.8★ · Full"
  },
  {
   "id": "MLB41087533",
@@ -124,7 +123,7 @@
   "categoria": "Impressoras",
   "subcategoria": "Creality",
   "preco": 2243,
-  "preco_atualizado_em": "2026-12-17",
+  "preco_atualizado_em": "2026-12-18",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_778429-MLA79216641862_092024-O.webp",
   "link": "https://meli.la/1jaSTBr",
   "destaque": "+5 mil vendidos · 4.8★ · Full"
@@ -135,7 +134,7 @@
   "categoria": "Impressoras",
   "subcategoria": "Flashforge",
   "preco": 3499.23,
-  "preco_atualizado_em": "2026-12-17",
+  "preco_atualizado_em": "2026-12-18",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_939202-MLA103154932514_012026-O.webp",
   "link": "https://meli.la/2dkfFTy",
   "destaque": "+1000 vendidos · 4.8★ · Full"
@@ -147,10 +146,22 @@
   "subcategoria": "PETG",
   "preco": 54.97,
   "preco_antigo": 250,
-  "preco_atualizado_em": "2026-12-17",
+  "preco_atualizado_em": "2026-12-18",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_913913-MLA121533744201_112026-O.webp",
   "link": "https://meli.la/1SKedqW",
   "destaque": "+500 vendidos · 4.8★ · Full"
+ },
+ {
+  "id": "MLBU768006905",
+  "titulo": "Filamento PETG 1,75mm 1kg",
+  "categoria": "Filamentos",
+  "subcategoria": "PETG",
+  "preco": 59.75,
+  "preco_antigo": 129,
+  "preco_atualizado_em": "2026-12-18",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_937184-MLB118868240622_102026-O-filamento-de-impressora-3d-petg-175mm-1kg.webp",
+  "link": "https://meli.la/1TUzdHT",
+  "destaque": "+10 mil vendidos · 4.8★ · Full"
  },
  {
   "id": "MLBU4904003297",
@@ -159,22 +170,10 @@
   "subcategoria": "PETG",
   "preco": 60.9,
   "preco_antigo": 120,
-  "preco_atualizado_em": "2026-12-17",
+  "preco_atualizado_em": "2026-12-18",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_750789-MLA115259752598_082026-O-filamento-petg-1kg-impressao-3d-175mm-xfull-premium-branco.webp",
   "link": "https://meli.la/2quQXVa",
   "destaque": "+10 mil vendidos · 4.9★ · menor preço"
- },
- {
-  "id": "MLBU768006905",
-  "titulo": "Filamento PETG 1,75mm 1kg",
-  "categoria": "Filamentos",
-  "subcategoria": "PETG",
-  "preco": 68.84,
-  "preco_antigo": 129,
-  "preco_atualizado_em": "2026-12-17",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_937184-MLB118868240622_102026-O-filamento-de-impressora-3d-petg-175mm-1kg.webp",
-  "link": "https://meli.la/1TUzdHT",
-  "destaque": "+10 mil vendidos · 4.8★ · Full"
  },
  {
   "id": "MLB6613364946",
@@ -183,7 +182,7 @@
   "subcategoria": "PLA",
   "preco": 78.15,
   "preco_antigo": 139,
-  "preco_atualizado_em": "2026-12-17",
+  "preco_atualizado_em": "2026-12-18",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_791133-MLB117709468150_102026-O-filamento-pla-175mm-1kg-para-impressora-3d-branco-ou-preto.webp",
   "link": "https://meli.la/2hTsxTJ",
   "destaque": "+10 mil vendidos · 4.9★ · Full"
@@ -195,7 +194,7 @@
   "subcategoria": "PETG",
   "preco": 78.99,
   "preco_antigo": 134,
-  "preco_atualizado_em": "2026-12-17",
+  "preco_atualizado_em": "2026-12-18",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_867379-MLA118257026735_092026-O.webp",
   "link": "https://meli.la/2y8y3Uq",
   "destaque": "+10 mil vendidos · 4.9★ · alta velocidade"
@@ -207,7 +206,7 @@
   "subcategoria": "PLA Silk",
   "preco": 109.9,
   "preco_antigo": 169,
-  "preco_atualizado_em": "2026-12-17",
+  "preco_atualizado_em": "2026-12-18",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_649924-MLA116379012000_092026-O.webp",
   "link": "https://meli.la/26JMZBi",
   "destaque": "+10 mil vendidos · 4.9★ · Full"
@@ -219,7 +218,7 @@
   "subcategoria": "PLA",
   "preco": 78.9,
   "preco_antigo": 119,
-  "preco_atualizado_em": "2026-12-17",
+  "preco_atualizado_em": "2026-12-18",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_853013-MLB121393872598_122026-O-filamento-pla-premium-1kg-high-speed-175mm-impressora-3d.webp",
   "link": "https://meli.la/2rP6ngq",
   "destaque": "+5 mil vendidos · 4.8★ · Full"
@@ -231,22 +230,10 @@
   "subcategoria": "PETG",
   "preco": 69.3,
   "preco_antigo": 99,
-  "preco_atualizado_em": "2026-12-17",
+  "preco_atualizado_em": "2026-12-18",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_606120-MLB116464773688_092026-O-filamento-impressora-3d-masterprint-petg-175mm-1kg.webp",
   "link": "https://meli.la/117hq7S",
   "destaque": "+10 mil vendidos · 4.9★ · Full"
- },
- {
-  "id": "MLB24741975",
-  "titulo": "Voolt3D PLA Velvet Preto 1kg (aveludado)",
-  "categoria": "Filamentos",
-  "subcategoria": "PLA",
-  "preco": 104.9,
-  "preco_antigo": 149,
-  "preco_atualizado_em": "2026-12-17",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_724744-MLA116492813246_092026-O.webp",
-  "link": "https://meli.la/2AC6TQN",
-  "destaque": "+100 mil vendidos · 4.9★ · Full"
  },
  {
   "id": "MLB24154100",
@@ -255,7 +242,7 @@
   "subcategoria": "PLA",
   "preco": 104.9,
   "preco_antigo": 149,
-  "preco_atualizado_em": "2026-12-17",
+  "preco_atualizado_em": "2026-12-18",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_933320-MLA116537924205_082026-O.webp",
   "link": "https://meli.la/1ThGAdn",
   "destaque": "+50 mil vendidos · 4.9★ · Full"
@@ -267,7 +254,7 @@
   "subcategoria": "PLA",
   "preco": 104.9,
   "preco_antigo": 149,
-  "preco_atualizado_em": "2026-12-17",
+  "preco_atualizado_em": "2026-12-18",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_639436-MLA116489729999_082026-O.webp",
   "link": "https://meli.la/33phAn5",
   "destaque": "+10 mil vendidos · 4.9★ · Full"
@@ -279,10 +266,21 @@
   "subcategoria": "PLA",
   "preco": 78.39,
   "preco_antigo": 99,
-  "preco_atualizado_em": "2026-12-17",
+  "preco_atualizado_em": "2026-12-18",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_770397-MLB120995094352_112026-O-impresso-3d-filamento-pla-plus-1kg-175mm-high-speed.webp",
   "link": "https://meli.la/1RcvFfa",
   "destaque": "+10 mil vendidos · 4.9★ · Full"
+ },
+ {
+  "id": "MLB24741975",
+  "titulo": "Voolt3D PLA Velvet Preto 1kg (aveludado)",
+  "categoria": "Filamentos",
+  "subcategoria": "PLA",
+  "preco": 104.9,
+  "preco_atualizado_em": "2026-12-18",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_724744-MLA116492813246_092026-O.webp",
+  "link": "https://meli.la/2AC6TQN",
+  "destaque": "+100 mil vendidos · 4.9★ · Full"
  },
  {
   "id": "MLBU1474951975",
@@ -291,7 +289,7 @@
   "subcategoria": "Placa",
   "preco": 109.5,
   "preco_antigo": 219,
-  "preco_atualizado_em": "2026-12-17",
+  "preco_atualizado_em": "2026-12-18",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_889018-MLB79491952383_092024-O-placa-pei-dupla-face-para-bambu-lab-x1-x1c-x1e-p1p-p1s-a1.webp",
   "link": "https://meli.la/2DWkANg",
   "destaque": "+100 vendidos · 4.9★ · Full"
@@ -303,7 +301,7 @@
   "subcategoria": "Ferramentas",
   "preco": 76.55,
   "preco_antigo": 138,
-  "preco_atualizado_em": "2026-12-17",
+  "preco_atualizado_em": "2026-12-18",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_946238-MLB116070672958_092026-O-kit-49-de-acessorios-ferramentas-completo-para-impressao-3d.webp",
   "link": "https://meli.la/2EaTMwA",
   "destaque": "+100 vendidos · 4.9★ · Full"
@@ -315,7 +313,7 @@
   "subcategoria": "Placa",
   "preco": 135.32,
   "preco_antigo": 199,
-  "preco_atualizado_em": "2026-12-17",
+  "preco_atualizado_em": "2026-12-18",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_892494-MLA118401328844_102026-O.webp",
   "link": "https://meli.la/2FF6udK",
   "destaque": "+100 vendidos · 4.8★ · Full"
@@ -327,34 +325,34 @@
   "subcategoria": "Bico",
   "preco": 19.79,
   "preco_antigo": 29,
-  "preco_atualizado_em": "2026-12-17",
+  "preco_atualizado_em": "2026-12-18",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_970494-MLB118149440753_092026-O.webp",
   "link": "https://meli.la/15E9aHH",
-  "destaque": "+1000 vendidos · 4.8★ · Full"
- },
- {
-  "id": "MLB78695474",
-  "titulo": "Placa fria Biqu Cryogrip Pro Frostbite (Bambu A1, P1, X1)",
-  "categoria": "Acessórios",
-  "subcategoria": "Placa",
-  "preco": 267.67,
-  "preco_antigo": 356,
-  "preco_atualizado_em": "2026-12-17",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_731290-MLA115542551776_082026-O.webp",
-  "link": "https://meli.la/2HvKv5A",
-  "destaque": "+1000 vendidos · 4.8★ · Full"
+  "destaque": "+1000 vendidos · 4.7★ · Full"
  },
  {
   "id": "MLB63438506",
   "titulo": "Secador de filamento com aquecimento (PLA, PETG, Nylon)",
   "categoria": "Acessórios",
   "subcategoria": "Secador",
-  "preco": 371.28,
+  "preco": 340.34,
   "preco_antigo": 478,
-  "preco_atualizado_em": "2026-12-17",
+  "preco_atualizado_em": "2026-12-18",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_607504-MLA101774456000_122025-O.webp",
   "link": "https://meli.la/2Jwufuo",
   "destaque": "+500 vendidos · 4.9★ · Full"
+ },
+ {
+  "id": "MLB78695474",
+  "titulo": "Placa fria Biqu Cryogrip Pro Frostbite (Bambu A1, P1, X1)",
+  "categoria": "Acessórios",
+  "subcategoria": "Placa",
+  "preco": 249,
+  "preco_antigo": 344,
+  "preco_atualizado_em": "2026-12-18",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_731290-MLA115542551776_082026-O.webp",
+  "link": "https://meli.la/2HvKv5A",
+  "destaque": "+1000 vendidos · 4.8★ · Full"
  },
  {
   "id": "MLBU4667878573",
@@ -363,10 +361,22 @@
   "subcategoria": "Bico",
   "preco": 59.99,
   "preco_antigo": 74,
-  "preco_atualizado_em": "2026-12-17",
+  "preco_atualizado_em": "2026-12-18",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_711464-MLB115950998957_082026-O-bico-nozzle-para-creality-hi-k2-plus-pro-02-04-06-08-mm.webp",
   "link": "https://meli.la/2DF3Rcv",
   "destaque": "+1000 vendidos · 4.7★ · Full"
+ },
+ {
+  "id": "MLB37505787",
+  "titulo": "Alicate de corte rente de precisão",
+  "categoria": "Acessórios",
+  "subcategoria": "Ferramentas",
+  "preco": 19,
+  "preco_atualizado_em": "2026-12-18",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_869643-MLA117475124233_092026-O.webp",
+  "link": "https://meli.la/1UuaRCw",
+  "destaque": "+1000 vendidos · 4.8★ · Full",
+  "preco_antigo": 23
  },
  {
   "id": "MLBU4025261396",
@@ -375,7 +385,7 @@
   "subcategoria": "Bico",
   "preco": 65.91,
   "preco_antigo": 74,
-  "preco_atualizado_em": "2026-12-17",
+  "preco_atualizado_em": "2026-12-18",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_664032-MLB112536076717_052026-O-hotend-compativel-bambu-lab-a1-e-a1-mini-bico-aco-endurecido.webp",
   "link": "https://meli.la/1zQ8C8t",
   "destaque": "+1000 vendidos · 4.8★ · Full"
@@ -387,7 +397,7 @@
   "subcategoria": "Peças",
   "preco": 26.58,
   "preco_antigo": 28,
-  "preco_atualizado_em": "2026-12-17",
+  "preco_atualizado_em": "2026-12-18",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_759751-MLB118259427757_092026-O-tubo-ptfe-2x4-filamento-175mm-impressora-3d.webp",
   "link": "https://meli.la/33mQYws",
   "destaque": "+1000 vendidos · 4.8★ · Full"
@@ -398,7 +408,7 @@
   "categoria": "Acessórios",
   "subcategoria": "Bico",
   "preco": 29.9,
-  "preco_atualizado_em": "2026-12-17",
+  "preco_atualizado_em": "2026-12-18",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_886268-MLA99569993446_122025-O.webp",
   "link": "https://meli.la/1vFEvxp",
   "destaque": "+1000 vendidos · 4.9★ · Full"
@@ -409,20 +419,9 @@
   "categoria": "Acessórios",
   "subcategoria": "Placa",
   "preco": 137.9,
-  "preco_atualizado_em": "2026-12-17",
+  "preco_atualizado_em": "2026-12-18",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_609409-MLB105981169155_012026-O-placa-magnetica-texturizada-bambu-lab-a1-x1-p1-no-brasil.webp",
   "link": "https://meli.la/2fpSm8Q",
   "destaque": "+500 vendidos · 4.9★ · Full"
- },
- {
-  "id": "MLB37505787",
-  "titulo": "Alicate de corte rente de precisão",
-  "categoria": "Acessórios",
-  "subcategoria": "Ferramentas",
-  "preco": 19.0,
-  "preco_atualizado_em": "2026-12-17",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_869643-MLA117475124233_092026-O.webp",
-  "link": "https://meli.la/1UuaRCw",
-  "destaque": "+1000 vendidos · 4.8★ · Full"
  }
 ]
